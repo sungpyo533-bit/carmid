@@ -1,0 +1,151 @@
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+.logo_text_en {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: clamp(14px, calc(0.129vw + 13.52px), 16px);
+    color: #fff;
+}
+
+.logo_text_ko {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: clamp(14px, calc(0.129vw + 13.52px), 16px);
+    color: #fff;
+}
+
+.logo_text {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: clamp(24px, calc(0.7767vw + 21.09px), 36px);
+    color: #fff;
+}
+
+.brand_text_title_font {
+    font-family: 'Pretendard';
+    font-weight: 600;
+    font-display: swap;
+    font-size: 40px;
+    color: #000;
+}
+
+.brand_text_p_font {
+    font-family: 'Pretendard';
+    font-weight: 600;
+    font-display: swap;
+    font-size: 16px;
+    color: #555;
+    line-height: 25px;
+}
+
+.brand_text_footer_font {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: 16px;
+    color: #888;
+}
+
+@media screen and (max-width:1280px) {
+    .brand_text_title_font {
+        font-size: clamp(24px, calc(1.77vw + 17.36px), 40px);
+    }
+
+    .brand_text_p_font {
+        font-size: clamp(14px, calc(0.22vw + 13.17px), 16px);
+        line-height: clamp(20px, calc(0.55vw + 17.93px), 25px);
+    }
+
+    .brand_text_footer_font {
+        font-size: clamp(14px, calc(0.22vw + 13.17px), 16px);
+    }
+}
+
+.best_title {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 20px;
+    color: #000;
+}
+
+.best_p {
+    font-family: 'Pretendard';
+    font-weight: 600;
+    font-display: swap;
+    font-size: 16px;
+    color: #888;
+}
+
+.best_left_text_title {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: 16px;
+    color: #000;
+    padding: 10px 0 5px 0;
+}
+
+.best_left_text_p {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 18px;
+    color: #000;
+}
+
+.best_text_p {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 16px;
+    color: #000;
+}
+
+.more_text {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: 16px;
+    color: #000;
+}
+
+@media screen and (max-width:1280px) {
+    .best_title {
+        font-size: clamp(16px, calc(0.442vw + 14.34px), 20px);
+    }
+
+    .best_p,
+    .more_text {
+        font-size: clamp(14px, calc(0.221vw + 13.17px), 16px);
+    }
+
+    .best_left_text_title {
+        font-size: clamp(12px, calc(0.442vw + 10.34px), 16px);
+        padding: clamp(5px, calc(0.552vw + 2.93px), 10px) 0 clamp(2px, calc(0.331vw + 0.76px), 5px) 0;
+    }
+
+    .best_left_text_p {
+        font-size: clamp(14px, calc(0.442vw + 12.34px), 18px);
+    }
+
+    .best_text_p {
+        font-size: clamp(14px, calc(0.442vw + 12.34px), 18px);
+    }
+}
+
+.footer_fonts {
+    font-family: 'Pretendard';
+    font-weight: 400;
+    font-display: swap;
+    font-size: 12px;
+    color: #fff;
+}
